@@ -127,16 +127,10 @@ vendor.gatekeeper.disable_spu=true
 debug.egl.hw=0
 debug.sf.auto_latch_unsignaled=0
 debug.sf.disable_client_composition_cache=1
-debug.sf.early.app.duration=16500000
-debug.sf.early.sf.duration=16000000
-debug.sf.earlyGl.app.duration=21000000
-debug.sf.earlyGl.sf.duration=13500000
 debug.sf.enable_gl_backpressure=1
 debug.sf.enable_hwc_vds=0
 debug.sf.hw=0
 debug.sf.latch_unsignaled=1
-debug.sf.late.app.duration=20500000
-debug.sf.late.sf.duration=10500000
 debug.sf.predict_hwc_composition_strategy=0
 debug.sf.treat_170m_as_sRGB=1
 debug.sf.use_phase_offsets_as_durations=1
@@ -222,3 +216,7 @@ ro.zram.periodic_wb_delay_hours=24
 
 # Zygote
 zygote.critical_window.minute=10
+
+# Enable Android 16 Features
+ro.surface_flinger.update_app_usage_with_refresh_rate=true
+vendor.display.disable_offline_rotator=1
