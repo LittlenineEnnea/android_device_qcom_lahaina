@@ -217,6 +217,3 @@ ro.zram.periodic_wb_delay_hours=24
 # Zygote
 zygote.critical_window.minute=10
 
-# Enable Android 16 Features
-ro.surface_flinger.update_app_usage_with_refresh_rate=true
-vendor.display.disable_offline_rotator=1

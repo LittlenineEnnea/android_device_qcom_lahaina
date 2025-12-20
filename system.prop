@@ -22,6 +22,3 @@ persist.device_config.mglru_native.lru_gen_config=core_and_mm_walk
 # Android 16 Features
 ro.storage_manager.enabled=true
 persist.wm.debug.predictive_back=1
-
-# Memory Freeze
-ro.config.use_freezer=true
